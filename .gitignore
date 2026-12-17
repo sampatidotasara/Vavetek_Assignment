@@ -1,0 +1,24 @@
+cat >> .gitignore <<'EOF'
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testing and lint caches
+.pytest_cache/
+.ruff_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+EOF

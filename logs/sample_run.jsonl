@@ -1,0 +1,47 @@
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Find three routes and recommend the shortest."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 673}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 11.602572, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 16.335309, "min_clearance_m": 0.505453}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Find three routes and recommend the shortest."}, "started_count": 5}
+{"event": "tool_failure", "tool": "plan_routes", "retry": 1, "error": "simulated transient generator failure"}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 673}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 11.602572, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 16.335309, "min_clearance_m": 0.505453}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}

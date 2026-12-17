@@ -1,0 +1,242 @@
+[
+  {
+    "timestamp": "2026-12-17T16:51:31.229455+00:00",
+    "case_key": "A",
+    "scene_id": "A",
+    "preference": "shortest",
+    "request": "Find three distinct valid routes while preserving all existing scene constraints. This time, prioritize the route with the greatest minimum obstacle clearance instead of the shortest distance. Compare all three routes and recommend the safest route based on measured clearance.",
+    "instruction": "Find three distinct valid routes while preserving all existing scene constraints. This time, prioritize the route with the greatest minimum obstacle clearance instead of the shortest distance. Compare all three routes and recommend the safest route based on measured clearance.",
+    "provider": "mock",
+    "result_file": "results/streamlit/ui_result_A_shortest_20261217T165131_229455Z.json",
+    "status": "ok",
+    "routes_count": 3,
+    "rejected_count": 1,
+    "attempts": 1,
+    "recommended_route_id": "R1",
+    "scene": {
+      "id": "A",
+      "bounds": {
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          10,
+          10,
+          10
+        ]
+      },
+      "start": [
+        1,
+        5,
+        2
+      ],
+      "goal": [
+        9,
+        5,
+        2
+      ],
+      "max_altitude": 9,
+      "max_distance": 30,
+      "clearance": 0.5,
+      "obstacles": [
+        {
+          "id": "O1",
+          "min": [
+            4,
+            3,
+            0
+          ],
+          "max": [
+            6,
+            7,
+            5
+          ]
+        }
+      ],
+      "preference": "shortest"
+    },
+    "events_count": 23
+  },
+  {
+    "timestamp": "2026-12-17T16:44:35.475086+00:00",
+    "case_key": "A",
+    "scene_id": "A",
+    "preference": "shortest",
+    "request": "Generate three distinct valid 3D drone routes from the start position to the goal position. Avoid all obstacles and maintain at least 0.5 metres of clearance. Recommend the shortest valid route. Show the route lengths, minimum clearances, waypoint coordinates, and validation results.",
+    "instruction": "Generate three distinct valid 3D drone routes from the start position to the goal position. Avoid all obstacles and maintain at least 0.5 metres of clearance. Recommend the shortest valid route. Show the route lengths, minimum clearances, waypoint coordinates, and validation results.",
+    "provider": "mock",
+    "result_file": "results/streamlit/ui_result_A_shortest_20261217T164435_475086Z.json",
+    "status": "ok",
+    "routes_count": 3,
+    "rejected_count": 1,
+    "attempts": 1,
+    "recommended_route_id": "R1",
+    "scene": {
+      "id": "A",
+      "bounds": {
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          10,
+          10,
+          10
+        ]
+      },
+      "start": [
+        1,
+        5,
+        2
+      ],
+      "goal": [
+        9,
+        5,
+        2
+      ],
+      "max_altitude": 9,
+      "max_distance": 30,
+      "clearance": 0.5,
+      "obstacles": [
+        {
+          "id": "O1",
+          "min": [
+            4,
+            3,
+            0
+          ],
+          "max": [
+            6,
+            7,
+            5
+          ]
+        }
+      ],
+      "preference": "shortest"
+    },
+    "events_count": 23
+  },
+  {
+    "timestamp": "2026-12-17T16:44:09.187725+00:00",
+    "case_key": "A",
+    "scene_id": "A",
+    "preference": "shortest",
+    "request": "Generate three distinct valid 3D drone routes from the start position to the goal position. Avoid all obstacles and maintain at least 0.5 metres of clearance. Recommend the shortest valid route. Show the route lengths, minimum clearances, waypoint coordinates, and validation results.",
+    "instruction": "Generate three distinct valid 3D drone routes from the start position to the goal position. Avoid all obstacles and maintain at least 0.5 metres of clearance. Recommend the shortest valid route. Show the route lengths, minimum clearances, waypoint coordinates, and validation results.",
+    "provider": "mock",
+    "result_file": "results/streamlit/ui_result_A_shortest_20261217T164409_187725Z.json",
+    "status": "ok",
+    "routes_count": 3,
+    "rejected_count": 1,
+    "attempts": 1,
+    "recommended_route_id": "R1",
+    "scene": {
+      "id": "A",
+      "bounds": {
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          10,
+          10,
+          10
+        ]
+      },
+      "start": [
+        1,
+        5,
+        2
+      ],
+      "goal": [
+        9,
+        5,
+        2
+      ],
+      "max_altitude": 9,
+      "max_distance": 30,
+      "clearance": 0.5,
+      "obstacles": [
+        {
+          "id": "O1",
+          "min": [
+            4,
+            3,
+            0
+          ],
+          "max": [
+            6,
+            7,
+            5
+          ]
+        }
+      ],
+      "preference": "shortest"
+    },
+    "events_count": 23
+  },
+  {
+    "timestamp": "2026-12-17T16:43:17.695549+00:00",
+    "case_key": "A",
+    "scene_id": "A",
+    "preference": "shortest",
+    "request": "Find three distinct valid routes and recommend the best one. Recommend the shortest route.",
+    "instruction": "",
+    "provider": "mock",
+    "result_file": "results/streamlit/ui_result_A_shortest_20261217T164317_695549Z.json",
+    "status": "ok",
+    "routes_count": 3,
+    "rejected_count": 1,
+    "attempts": 1,
+    "recommended_route_id": "R1",
+    "scene": {
+      "id": "A",
+      "bounds": {
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          10,
+          10,
+          10
+        ]
+      },
+      "start": [
+        1,
+        5,
+        2
+      ],
+      "goal": [
+        9,
+        5,
+        2
+      ],
+      "max_altitude": 9,
+      "max_distance": 30,
+      "clearance": 0.5,
+      "obstacles": [
+        {
+          "id": "O1",
+          "min": [
+            4,
+            3,
+            0
+          ],
+          "max": [
+            6,
+            7,
+            5
+          ]
+        }
+      ],
+      "preference": "shortest"
+    },
+    "events_count": 23
+  }
+]

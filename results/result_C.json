@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "C",
+  "request": "Generate three routes.",
+  "status": "infeasible",
+  "preference": "shortest",
+  "constraints_applied": {
+    "start": [
+      1.0,
+      5.0,
+      2.0
+    ],
+    "goal": [
+      9.0,
+      5.0,
+      2.0
+    ],
+    "max_altitude": 9,
+    "max_distance": 30,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "wall"
+    ]
+  },
+  "routes": [],
+  "recommended_route_id": null,
+  "rejected_routes": [],
+  "attempts": 0,
+  "max_attempts": 12,
+  "explanation": "Infeasible: Obstacle(s) wall span the entire cross-section of the allowed space at axis x=5.000 between start and goal, so no continuous valid route can pass.",
+  "shortfall": {
+    "kind": "proven",
+    "code": "WALL_SEPARATES_START_GOAL",
+    "reason": "Obstacle(s) wall span the entire cross-section of the allowed space at axis x=5.000 between start and goal, so no continuous valid route can pass."
+  }
+}

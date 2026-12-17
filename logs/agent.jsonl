@@ -1,0 +1,314 @@
+{"event": "request", "scene": "datasets/case_a.json", "request": "Find three routes and recommend the shortest.", "session": "/tmp/opencode/vavetek_public_session.json"}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Find three routes and recommend the shortest."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 675}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 11.602572, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 16.335309, "min_clearance_m": 0.505453}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_A.json"}
+{"event": "request", "scene": "datasets/case_a.json", "request": "Use case B obstacles and limit altitude to 4 m.", "session": "/tmp/opencode/vavetek_public_session.json"}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "switch_case", "arguments": {"case_reference": "b", "fields": ["id", "obstacles"]}, "started_count": 3}
+{"event": "tool_result", "tool": "switch_case", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"max_altitude": 4.0}, "started_count": 5}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Use case B obstacles and limit altitude to 4 m."}, "started_count": 7}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 305}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071126, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 18.099435, "min_clearance_m": 1.455275}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 15.209975, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 19.09653, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 11.565545, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 10.131145, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 10.131234, "min_clearance_m": 0.5001}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 8}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_B.json"}
+{"event": "request", "scene": "datasets/case_a.json", "request": "Now find the route with the greatest clearance among the feasible routes.", "session": "/tmp/opencode/vavetek_public_session.json"}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "clearance"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Now find the route with the greatest clearance among the feasible routes."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 12, "elapsed_ms": 917}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 18.0, "min_clearance_m": 3.0}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071126, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 15.209975, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 19.09653, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 13.101763, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 10.131145, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 10.131234, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 11, "valid": true, "length_m": 10.131434, "min_clearance_m": 0.5}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 11, "total_valid": 11, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_B_clearance.json"}
+{"event": "request", "scene": "datasets/case_c.json", "request": "Find three routes and recommend the shortest.", "session": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Find three routes and recommend the shortest."}, "started_count": 5}
+{"event": "decision", "status": "infeasible", "reason": "Obstacle(s) wall span the entire cross-section of the allowed space at axis x=5.000 between start and goal, so no continuous valid route can pass."}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "infeasible", "attempts": 0, "recommended": null}
+{"event": "final", "status": "infeasible", "attempts": 0, "recommended_route_id": null, "out": "results/result_C.json"}
+{"event": "request", "scene": "datasets/case_b.json", "request": "Find three routes and recommend the shortest.", "session": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Find three routes and recommend the shortest."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 311}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071126, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 18.099435, "min_clearance_m": 1.455275}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 15.209975, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 19.09653, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 11.565545, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 10.131145, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 10.131234, "min_clearance_m": 0.5001}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_B_direct.json"}
+{"event": "request", "scene": "datasets/case_a.json", "request": "Find three routes and recommend the shortest.", "session": "/tmp/opencode/vavetek_final_session.json"}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Find three routes and recommend the shortest."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 672}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 11.602572, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 16.335309, "min_clearance_m": 0.505453}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_A.json"}
+{"event": "request", "scene": "datasets/case_a.json", "request": "Use case B obstacles and limit altitude to 4 m.", "session": "/tmp/opencode/vavetek_final_session.json"}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "switch_case", "arguments": {"case_reference": "b", "fields": ["id", "obstacles"]}, "started_count": 3}
+{"event": "tool_result", "tool": "switch_case", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"max_altitude": 4.0}, "started_count": 5}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Use case B obstacles and limit altitude to 4 m."}, "started_count": 7}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 307}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071126, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 18.099435, "min_clearance_m": 1.455275}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 15.209975, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 19.09653, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 11.565545, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 10.131145, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 10.131234, "min_clearance_m": 0.5001}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 8}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_B.json"}
+{"event": "request", "scene": "datasets/case_a.json", "request": "Now find the route with the greatest clearance among the feasible routes.", "session": "/tmp/opencode/vavetek_final_session.json"}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "clearance"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Now find the route with the greatest clearance among the feasible routes."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 12, "elapsed_ms": 904}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 18.0, "min_clearance_m": 3.0}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071126, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 15.209975, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 19.09653, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 13.101763, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 10.131145, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 10.131234, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 11, "valid": true, "length_m": 10.131434, "min_clearance_m": 0.5}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 11, "total_valid": 11, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_B_clearance.json"}
+{"event": "request", "scene": "datasets/case_c.json", "request": "Find three routes and recommend the shortest.", "session": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Find three routes and recommend the shortest."}, "started_count": 5}
+{"event": "decision", "status": "infeasible", "reason": "Obstacle(s) wall span the entire cross-section of the allowed space at axis x=5.000 between start and goal, so no continuous valid route can pass."}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "infeasible", "attempts": 0, "recommended": null}
+{"event": "final", "status": "infeasible", "attempts": 0, "recommended_route_id": null, "out": "results/result_C.json"}
+{"event": "request", "scene": "datasets/case_b.json", "request": "Find three routes and recommend the shortest.", "session": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Find three routes and recommend the shortest."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 319}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071126, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 18.099435, "min_clearance_m": 1.455275}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 15.209975, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 19.09653, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 11.565545, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 10.131145, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 10.131234, "min_clearance_m": 0.5001}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_B_direct.json"}
+{"event": "request", "scene": "datasets/case_a.json", "request": "Generate three distinct valid routes and recommend the shortest.", "session": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Generate three distinct valid routes and recommend the shortest."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 2427}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 11.602572, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 11.660454, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 13.965947, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 16.335309, "min_clearance_m": 0.505453}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_A.json"}
+{"event": "request", "scene": "datasets/case_b.json", "request": "Generate three distinct valid routes and recommend the shortest.", "session": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "shortest"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Generate three distinct valid routes and recommend the shortest."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 11, "elapsed_ms": 417}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 10.071126, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 13.023234, "min_clearance_m": 0.538106}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 18.099435, "min_clearance_m": 1.455275}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 15.209975, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 19.09653, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 11.565545, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 10.131145, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 10.131234, "min_clearance_m": 0.5001}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 10, "total_valid": 10, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_B.json"}
+{"event": "request", "scene": "datasets/case_b.json", "request": "Generate three routes and recommend the one with maximum clearance.", "session": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "update_constraints", "arguments": {"preference": "clearance"}, "started_count": 3}
+{"event": "tool_result", "tool": "update_constraints", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Generate three routes and recommend the one with maximum clearance."}, "started_count": 5}
+{"event": "tool_call", "tool": "generate_routes", "attempt": 1, "strategy": "primary"}
+{"event": "tool_result", "tool": "generate_routes", "attempt": 1, "candidates": 12, "elapsed_ms": 1328}
+{"event": "validation", "attempt": 1, "candidate": 0, "valid": false, "failed_checks": ["obstacle_clearance"]}
+{"event": "validation", "attempt": 1, "candidate": 1, "valid": true, "length_m": 18.0, "min_clearance_m": 3.0}
+{"event": "validation", "attempt": 1, "candidate": 2, "valid": true, "length_m": 10.071126, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 3, "valid": true, "length_m": 10.071268, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 4, "valid": true, "length_m": 15.209975, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 5, "valid": true, "length_m": 19.09653, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 6, "valid": true, "length_m": 13.101763, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 7, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 8, "valid": true, "length_m": 10.101108, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 9, "valid": true, "length_m": 10.131145, "min_clearance_m": 0.5}
+{"event": "validation", "attempt": 1, "candidate": 10, "valid": true, "length_m": 10.131234, "min_clearance_m": 0.5001}
+{"event": "validation", "attempt": 1, "candidate": 11, "valid": true, "length_m": 10.131434, "min_clearance_m": 0.5}
+{"event": "attempt_summary", "attempt": 1, "strategy": "primary", "new_valid": 11, "total_valid": 11, "distinct_selected": 3}
+{"event": "decision", "status": "ok", "recommended": "R1", "attempts": 1, "routes": 3}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 6}
+{"event": "decision", "status": "ok", "attempts": 1, "recommended": "R1"}
+{"event": "final", "status": "ok", "attempts": 1, "recommended_route_id": "R1", "out": "results/result_B_clearance.json"}
+{"event": "request", "scene": "datasets/case_c.json", "request": "Generate three routes.", "session": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 2}
+{"event": "tool_call", "tool": "plan_routes", "arguments": {"request": "Generate three routes."}, "started_count": 3}
+{"event": "decision", "status": "infeasible", "reason": "Obstacle(s) wall span the entire cross-section of the allowed space at axis x=5.000 between start and goal, so no continuous valid route can pass."}
+{"event": "tool_result", "tool": "plan_routes", "ok": true, "error": null}
+{"event": "llm_call", "provider": "mock", "attempt": 1, "turns": 4}
+{"event": "decision", "status": "infeasible", "attempts": 0, "recommended": null}
+{"event": "final", "status": "infeasible", "attempts": 0, "recommended_route_id": null, "out": "results/result_C.json"}
