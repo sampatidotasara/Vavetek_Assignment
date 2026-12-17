@@ -363,3 +363,13 @@ simulated transient tool failure with retry).
   switching, add/remove obstacles, start/goal vectors); open-ended phrasing
   should be run with a real configured LLM provider.
 # Vavetek_Assignment
+cat >> README.md <<'EOF'
+
+## Contributors
+
+**Sampati Dotasra**  
+Project Developer & Contributor
+
+- GitHub: [@sampatidotasara](https://github.com/sampatidotasara)
+- Contributions: Project development, 3D route planning, AI agent integration, route validation, Streamlit dashboard, and documentation.
+EOF
